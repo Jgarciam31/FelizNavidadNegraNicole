@@ -2,12 +2,12 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Feliz Navidad, Nicole</title>
+<title>Feliz Navidad, a la Negra Nicole</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#102552">
 <meta property="og:type" content="website">
 <meta property="og:title" content="¡Feliz Navidad, Nicole! 🎄✨">
-<meta property="og:description" content="Para mi prima Nicole Madrid («la negrita Nicole»): abre tu sorpresa navideña y descubre tus regalos.">
+<meta property="og:description" content="Para mi prima la negra Nicole: abre tu sorpresa navideña y descubre tus regalos.">
 <style>
 :root{
   --bg1:#102552;--bg2:#1e3f82;--text:#f7fbff;--gold:#ffd466;
@@ -82,14 +82,14 @@ p.sub{font-size:1.06rem;opacity:.93;margin:.5em 0 1em;line-height:1.5}
 <body>
 <div id="lights"></div>
 <div id="santa">🎅🛷🦌</div>
-<div id="santaMsg">🎅 ¡Jo, jo, jo! ¡Un saludo especial para Nicole Madrid! ✨</div>
+<div id="santaMsg">🎅 ¡Jo, jo, jo! ¡Un saludo especial para la Negra Nicole! ✨</div>
 <button id="mute" aria-label="Activar o silenciar música">🔊</button>
 <div id="game"><div id="hud"><span id="gl"></span><span id="gs"></span></div><div id="hint"></div><div id="basket">🧺</div></div>
 <main>
   <section id="intro">
     <div style="font-size:2rem">✨ 🎄 🎁 ✨</div>
     <div class="pill">Prima favorita · Edición Especial</div>
-    <h1>¡Feliz Navidad,<br>Nicole!</h1>
+    <h1>¡Feliz Navidad,<br>La Negra Nicole!</h1>
     <div class="tag">Nicole Madrid · «La negrita Nicole» · Premio a la prima más querida ✨</div>
     <p class="sub">Una Navidad más de risas y bromas de familia.<br>Primero gánate tus regalos… 🎁</p>
     <button id="bigGift" aria-label="Abrir sorpresa navideña">🎁</button>
@@ -97,7 +97,7 @@ p.sub{font-size:1.06rem;opacity:.93;margin:.5em 0 1em;line-height:1.5}
   </section>
   <section id="show">
     <div id="tree">🎄</div>
-    <div class="pill">Nicole Madrid · Edición Navidad</div>
+    <div class="pill">La Negra Nicole · Edición Navidad</div>
     <h1>¡Para ti,<br>prima Nicole!</h1>
     <div class="tag">Cero aburrimiento garantizado en familia ✨</div>
     <div class="info-box">
@@ -107,7 +107,7 @@ p.sub{font-size:1.06rem;opacity:.93;margin:.5em 0 1em;line-height:1.5}
     </div>
     <div class="note">📜 Mensajes aprobados por la familia…</div>
     <p class="sub">Abre las seis cajas y lee la carta que te escribí</p>
-    <button class="cta" id="letterBtn">💌 Leer mi carta para ti, prima</button>
+    <button class="cta" id="letterBtn">Abre esta Carta Negra</button>
     <div id="grid"></div>
     <div id="count"></div>
     <div id="final">¡Feliz Navidad, prima Nicole! Gracias por las risas, por tu apoyo y por alegrarme los días este año.<br>¡Un abrazo enorme y mis mejores deseos para el próximo año! 🎄✨🥂</div>
@@ -119,14 +119,14 @@ p.sub{font-size:1.06rem;opacity:.93;margin:.5em 0 1em;line-height:1.5}
 "use strict";
 var $=function(i){return document.getElementById(i)};
 var msgs=[
-  ["🎄","¡Feliz Navidad, negrita! Gracias por alegrarme los días este año. Contigo hasta un lunes se siente como viernes. 😂"],
-  ["😂","Oficialmente eres Nicole Madrid, pero para mí eres «la negrita Nicole»: la que llega y de una vez cambia el ambiente. 😎"],
+  ["🎄","¡Feliz Navidad, negra! Gracias por oscurecer los días este año. Contigo hasta un viernes se siente como lunes. 😂"],
+  ["😂","Oficialmente eres La Negra Nicole, eres la que llega y de una vez cambia el ambiente haciendolo mas oscuro. 😎"],
   ["🤝","Gracias por ayudarme y apoyarme este año. Cuando la cosa se puso difícil, ahí estabas tú. Eso no se olvida. 💛"],
-  ["🍽️","Seamos honestos: tú no vienes a la cena, vienes a la inspección de calidad de cada plato. Y siempre repites. 🍗😂"],
-  ["🌟","A veces me dan ganas de molestarte… y luego me acuerdo de lo mucho que te quiero y de que eres mi prima. Te salvaste. 😂❤️"],
-  ["✨","Que nunca te falte con quién reír, qué comer ni a quién molestar. ¡Te quiero, negrita! 🥂"]
+  ["🍽️","Seamos honestos: tú no llenas de oscuridad la oficina pero le pones ambiente 🍗😂"],
+  ["🌟","A veces me dan ganas de molestarte… y luego me acuerdo de los oscuros de tus dias. Te salvaste. 😂"],
+  ["✨","Que nunca te falte con quién reír, qué comer ni a quién molestar. ¡Te quiero, negra Nicole! 🥂"]
 ];
-var LETTER="Querida prima Nicole: 🎄✨\n\nQuería prepararte algo distinto esta Navidad, porque te lo mereces.\n\nEn el papel eres Nicole Madrid, pero para mí siempre serás «la negrita Nicole»: mi prima divertida, la que me alegra el día solo con llegar.\n\nGracias por ayudarme y apoyarme este año. En los momentos buenos y en los no tan buenos, siempre estuviste ahí, y eso vale muchísimo para mí.\n\nA veces me dan ganas de molestarte, pero luego me acuerdo de lo mucho que te quiero y de que eres mi prima. Qué suerte tengo de tenerte en la familia.\n\nTe deseo una Navidad llena de paz, salud, comida rica y abrazos, y un año nuevo con todas tus metas cumplidas.\n\n¡Feliz Navidad, prima! Un abrazo enorme. 🎅🥂";
+var LETTER="Querida prima Nicole: 🎄✨\n\nQuería prepararte algo distinto esta Navidad, porque te lo mereces.\n\nEn el papel eres Nicole Madrid, pero para mí siempre serás la negra Nicole, mi prima divertida, la que me alegra el día solo con llegar.\n\nGracias por ayudarme y apoyarme este año. En los momentos buenos y en los no tan buenos, siempre estuviste ahí, y eso vale muchísimo para mí.\n\nA veces me dan ganas de molestarte, pero luego me acuerdo de lo mucho que te quiero y de que eres mi prima. Qué suerte tengo de tenerte en la familia.\n\nTe deseo una Navidad llena de paz, salud, comida rica y abrazos, y un año nuevo con todas tus metas cumplidas.\n\n¡Feliz Navidad, prima! Un abrazo enorme. 🎅🥂";
 var opened=0,ctx=null,muted=false,master=null,playing=false,letterRead=false,afterClose=null,gs=null,finalShown=false;
 var L=$("lights"),cols=["#ff5c77","#ffd466","#5ce1e6","#7bed9f","#ff9f43"];
 for(var i=0;i<14;i++){
